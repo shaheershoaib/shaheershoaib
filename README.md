@@ -44,7 +44,7 @@ I build tools for AI coding agents, and small desktop apps. The agent tools are 
 | | |
 | --- | --- |
 | **[SpaceSwipe](https://github.com/shaheershoaib/SpaceSwipe)** | macOS-style three-finger swipes between full-screen apps on Windows, with a separate row of apps per monitor. |
-| **[Trackpad Switch](https://github.com/shaheershoaib/trackpad-switch)** | A Magic Trackpad that follows your KVM switch between a Windows PC and a Mac, over Bluetooth. |
+| **[Trackpad Switch](https://github.com/shaheershoaib/TrackpadSwitch)** | A Magic Trackpad that follows your KVM switch between a Windows PC and a Mac, over Bluetooth. |
 
 <div align="center">
 
