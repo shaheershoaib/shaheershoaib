@@ -22,7 +22,7 @@ I build tools for AI coding agents, and small desktop apps. The agent tools are 
 
 ### Tools for coding agents
 
-- **[system-explainer](https://github.com/shaheershoaib/system-explainer)**: turn a repo into an interactive onboarding course, and check that what the course says is true.
+- **[system-explainer](https://github.com/shaheershoaib/system-explainer)**: turn a repo into an interactive onboarding course, and check that what the course says is true. [Live demo](https://shaheershoaib.github.io/system-explainer/)
 - **[receipts](https://github.com/shaheershoaib/receipts)**: re-prove an AI fix before you trust it, with verification gates, a Claude Code plugin and a CI enforcer.
 - **[fanout](https://github.com/shaheershoaib/fanout)**: decide what coding work can run in parallel, what has to wait, and in what order. Then run it.
 - **[data-migration](https://github.com/shaheershoaib/data-migration)**: prove a data migration landed correctly by checking the destination, since row counts can match a wrong result.
