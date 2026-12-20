@@ -22,33 +22,25 @@ I build tools for AI coding agents, and small desktop apps. The agent tools are 
 
 ### Tools for coding agents
 
-| | |
-| --- | --- |
-| **[receipts](https://github.com/shaheershoaib/receipts)** | Re-prove an AI fix before you trust it: verification gates, a Claude Code plugin and a CI enforcer. |
-| **[fanout](https://github.com/shaheershoaib/fanout)** | Decide what coding work can run in parallel, what has to wait, and in what order. Then run it. |
-| **[system-explainer](https://github.com/shaheershoaib/system-explainer)** | Turn a repo into an interactive onboarding course, and check that what the course says is true. |
-| **[data-migration](https://github.com/shaheershoaib/data-migration)** | Prove a data migration landed correctly by checking the destination, since row counts can match a wrong result. |
-| **[setup-audit](https://github.com/shaheershoaib/setup-audit)** | A health check for `~/.claude`: skills that never load, hooks that do nothing, MCP servers whose entry file is gone. |
-| **[design-audit](https://github.com/shaheershoaib/design-audit)** | Extract the design system a codebase already ships, as a browsable inventory. |
-| **[tells](https://github.com/shaheershoaib/tells)** | Measure how often your agent's replies read as AI-written, per week and per model. Then keep those phrases out. |
+- **[system-explainer](https://github.com/shaheershoaib/system-explainer)**: turn a repo into an interactive onboarding course, and check that what the course says is true.
+- **[receipts](https://github.com/shaheershoaib/receipts)**: re-prove an AI fix before you trust it, with verification gates, a Claude Code plugin and a CI enforcer.
+- **[fanout](https://github.com/shaheershoaib/fanout)**: decide what coding work can run in parallel, what has to wait, and in what order. Then run it.
+- **[data-migration](https://github.com/shaheershoaib/data-migration)**: prove a data migration landed correctly by checking the destination, since row counts can match a wrong result.
+
+Also: [setup-audit](https://github.com/shaheershoaib/setup-audit), [design-audit](https://github.com/shaheershoaib/design-audit) and [tells](https://github.com/shaheershoaib/tells).
 
 ### Claude Code mods
 
-| | |
-| --- | --- |
-| **[agent-warehouse](https://github.com/shaheershoaib/agent-warehouse)** | Your session's agents as little robots in a warehouse, working at the station their tools need. |
-| **[usage-meter](https://github.com/shaheershoaib/usage-meter)** | Live 5-hour, weekly and usage-credit usage above the prompt. |
+- **[agent-warehouse](https://github.com/shaheershoaib/agent-warehouse)**: your session's agents as little robots in a warehouse, working at the station their tools need.
+- **[usage-meter](https://github.com/shaheershoaib/usage-meter)**: live 5-hour, weekly and usage-credit usage above the prompt.
 
 ### Desktop
 
-| | |
-| --- | --- |
-| **[SpaceSwipe](https://github.com/shaheershoaib/SpaceSwipe)** | macOS-style three-finger swipes between full-screen apps on Windows, with a separate row of apps per monitor. |
-| **[Trackpad Switch](https://github.com/shaheershoaib/TrackpadSwitch)** | A Magic Trackpad that follows your KVM switch between a Windows PC and a Mac, over Bluetooth. |
+- **[SpaceSwipe](https://github.com/shaheershoaib/SpaceSwipe)**: macOS-style three-finger swipes between full-screen apps on Windows, with a separate row of apps per monitor.
+- **[Trackpad Switch](https://github.com/shaheershoaib/TrackpadSwitch)**: a Magic Trackpad that follows your KVM switch between a Windows PC and a Mac, over Bluetooth.
 
 <div align="center">
 
-<img src="https://github-readme-stats.anuraghazra1.vercel.app/api?username=shaheershoaib&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=1A1B27&title_color=70A5FD&icon_color=BF91F3" alt="GitHub stats for shaheershoaib" height="165" />
 <img src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=shaheershoaib&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=1A1B27&title_color=70A5FD" alt="Most used languages" height="165" />
 
 <br /><br />
